@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>forgeML · Churn Intelligence</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="bgGrid" aria-hidden="true"></div>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="mark" aria-hidden="true"></div>
+          <div class="brandText">
+            <div class="brandName">forgeML</div>
+            <div class="brandTag">Churn Intelligence</div>
+          </div>
+        </div>
+
+        <nav class="nav">
+          <a class="navLink" href="#/predict">Predict</a>
+          <a class="navLink" href="#/results">Results</a>
+          <a class="navLink" href="#/data">Database</a>
+          <a class="navLink" href="#/model">Model</a>
+        </nav>
+
+        <div class="metrics">
+          <div class="chip">
+            <div class="chipLabel">AUC</div>
+            <div class="chipValue" id="auc">—</div>
+          </div>
+          <div class="chip">
+            <div class="chipLabel">Accuracy</div>
+            <div class="chipValue" id="acc">—</div>
+          </div>
+        </div>
+      </header>
+
+      <main class="main">
+        <div id="app"></div>
+      </main>
+
+      <footer class="footer">
+        <div class="footerLeft">
+          Transparent demo: reproducible training → stored artifacts → explainable output.
+        </div>
+        <div class="footerRight">
+          <span class="liveDot" aria-hidden="true"></span>
+          <span>Serving model from <span class="mono">artifacts/</span></span>
+        </div>
+      </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+
